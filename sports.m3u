@@ -1,0 +1,91 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hWo7Ba4.png" group-title="Sports",SONY TEN 1
+https://dtvxtream.com/sonyliv2/index.php?id=300256&file=master_3500.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/W96KVqu.png" group-title="Sports",SONY TEN 2
+https://dtvxtream.com/sonyliv2/300273.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vG19HxD.png" group-title="Sports",SONY TEN 3
+https://plu1.myluck1.top:8088/live/webcricten3/playlist.m3u8?id=122866&pk=000affe68ec9acd1d17eeb194131da6682a44900efc9b36aa3b21deb9d24ceef6c47055c9feb7698008fe50338c266c9c08a2b7f4ef734f43340aa39e75b6755
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dVRMHM4.png" group-title="Sports",SONY TEN 4
+https://dtvxtream.com/sonyliv2/301738.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2JzlorD.png" group-title="Sports",T SPORTS
+https://tv4wap.github.io/p2/?url=https%3A%2F%2Ftv4wap.github.io%2FID11%3Fid%3Dastrocricket1
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVC0SNSm/ten-ckt-logo.png" group-title="Sports",Ten Cricket 
+https://edge3-moblive.yuppcdn.net/drm/smil:tencricketdrm.smil/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/J2Ky5OO.png" group-title="Sports",DD Sports
+https://cdn-6.pishow.tv/live/13/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E5jjKHI.png" group-title="Sports",Star Sports 1
+https://live20.bozztv.com/akamaissh101/ssh101/vboxsungosttamil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E5jjKHI.png" group-title="Sports",Star Sports 1 (Alt)
+https://muc100.myluck1.top:8088/live/starsp1/playlist.m3u8?vidictid=203452029914&id=121812&pk=000affe68ec9acd1d17eeb194131da6682a44900efc9b36aa3b21deb9d24ceef258b3cc5463101b9f1bd8c3b3d62207e3984dc93d690f4d3ad85cacfc2ac32fc
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports",PTV Sports
+https://url21x.com/PTV.html
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/6qDg2JN8/rtasport.png" group-title="Sports",RTA Sports
+https://rtatv.akamaized.net/Content/HLS/Live/channel(RTA3)/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/QNczJxvr/A-Sports-Logo.png" group-title="Sports",A Sports
+https://url21x.com/astro.html
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8PBFQ3Qj/IMG-20250910-153116.png" group-title="Sports",Ten Sports
+https://tapmadlive.akamaized.net/tapmadold/tensports.smil/chunklist_w1543578491_b1248000_slENG.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VLgm4F21/63c1e52872e94.jpg" group-title="Sports",Tamasha Live
+https://cdn2aws.tamashaweb.com/out/v1/bbe6ba6d0d1c47fbb8042a49b64db630/index_2.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/KcBjdCC7/mark.jpg" group-title="Sports",Myco Live
+https://ml-pull-rtmp-pk1.myco.io/AsiaCup2/hls/AsiaCup2_Logo-H264-1080p.m3u8?pkg_media=video&pkg_hm=index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sDGmdfs6/Eurosport-Logo.png" group-title="Sports",Eurosport
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/Eurosport-abr/live/182M/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/v7nSm7M.png" group-title="Sports",Willow
+https://tgs3.myluck1.top:8088/mobile/stream1_240p/playlist.m3u8?vidictid=203424285930&id=2&pk=000affe68ec9acd1d17eeb194131da6682a44900efc9b36aa3b21deb9d24ceeff9a8f1989653e3760906d620d8ed98b43ebc6d0e494e3dd9c8e1c73df6ed67ef
+#EXTINF:-1 tvg-logo="https://i.imgur.com/v7nSm7M.png" group-title="Sports",Willow Cricket
+https://plu1.myluck1.top:8088/live/webcricn02/playlist.m3u8?id=115656&pk=000affe68ec9acd1d17eeb194131da6682a44900efc9b36aa3b21deb9d24ceef6c47055c9feb7698008fe50338c266c9c08a2b7f4ef734f43340aa39e75b6755
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SuTOqKi.png" group-title="Sports",Sky Sports
+https://plu1.myluck1.top:8088/live/webcricsky/playlist.m3u8?id=121345&pk=000affe68ec9acd1d17eeb194131da6682a44900efc9b36aa3b21deb9d24ceef6c47055c9feb7698008fe50338c266c9c08a2b7f4ef734f43340aa39e75b6755
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XA3zxEE.png" group-title="Sports",TNT1 Sports
+https://plu2.myluck1.top:8088/live/webcrice09/playlist.m3u8?id=116730&pk=000affe68ec9acd1d17eeb194131da6682a44900efc9b36aa3b21deb9d24ceef315e632d94839e5236211cece79914b43bbfc5fd2622e16186fd8c8f78853709
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E6pLvOV.png" group-title="Sports",TNT2 Sports
+https://txy1.myluck1.top:8088/mobile/stream5_240p/playlist.m3u8?vidictid=203436976145&id=18&pk=000affe68ec9acd1d17eeb194131da6682a44900efc9b36aa3b21deb9d24ceef1b1235bdd1ca24836a395997a17bd6206f487937fb866fddaab61618b0d1668a
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LFSMbpN.png" group-title="Sports",TNT3 SPORTS
+https://txy6.myluck1.top:8088/mobile/stream2_240p/playlist.m3u8?id=6&pk=000affe68ec9acd1d17eeb194131da6682a44900efc9b36aa3b21deb9d24ceef7d65d98970532c90a4a1b0e616a3283f8c5d7ba379ff54670bcaa043923ed426
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sgsMjg2r/Caribbean-Premier-League.jpg" group-title="Sports",CPL
+https://73.scjustfor.info/mobile/stream5_240p/playlist.m3u8?vidictid=20344249481&id=18&pk=8baa3d29293aa65560eead49f9e76166818069783da770047ba126c44a4cf708
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bNrf9Gz3/pngtree-cricket-logo-player-bat-boll-and-stump-png-image-15581859.png" group-title="Sports",Cricket World
+https://txy1.myluck1.top:8088/mobile/stream4_240p/playlist.m3u8?vidictid=203437224070&id=14&pk=000affe68ec9acd1d17eeb194131da6682a44900efc9b36aa3b21deb9d24ceef1b1235bdd1ca24836a395997a17bd6206f487937fb866fddaab61618b0d1668a
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Op4EsaB.png" group-title="News",Geo News
+https://jk3lz82elw79-hls-live.5centscdn.com/newgeonews/07811dc6c422334ce36a09ff5cd6fe71.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/K85QNzjF/arynews.png" group-title="News",ARY News
+https://cdn02khi.tamashaweb.com:8087/jazzauth/ARYnews-abr/live/vsat-arynews-L/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/htHtP9VP/dunyanews.png" group-title="News",Dunya News
+https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/r3U4A1P.png" group-title="News",Samaa
+https://cdn5.mjunoon.tv:8087/web/SAMAA-173/live/173H/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vcSFetk.png" group-title="News",City 42
+https://tapmadlive.akamaized.net/tapmadold/city42.smil/chunklist_w1939664964_b748000_slEng.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gp1Ao4s.jpeg" group-title="News",92 News
+https://tapmadlive.akamaized.net/tapmadold/92news.smil/chunklist_w261649448_b1248000_slENG.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8CWRQcZS/472-4725557-tv-channel-logos-ktn-news.jpg" group-title="News",KTN News
+https://cdn5.mjunoon.tv:8087/web/KTNNews-151/live/151M/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yYMh3JJ.png" group-title="News",Such TV
+https://video.primexsports.com/suchnews/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VXVnXXi.png" group-title="News",GNN
+https://cdn5.mjunoon.tv:8087/web/gnnnews-181/live/181M/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bQfQeEA.jpeg" group-title="News",Lahore News
+https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Fpn8VU7.png" group-title="News",PTV News
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/PTVWorld-abr/live/191M/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IJH47fJ.png" group-title="News",Discover Pakistan
+https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YqTq1Z00/Hum-Sitaray-Logo.png" group-title="Entertainment",Hum Sitaray
+https://cdn05khi.tamashaweb.com:8087/jazzauth/HumSitaray-abr/live/vsat-107L/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RFMG0PzV/333721437245ccc832fb7b906272d47f-icon.png" group-title="Entertainment",ARY Zindagi
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/ARYzindagi-abr/live/vsat-aryzindagi-L/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7ZmSsPJy/geokahani.png" group-title="Entertainment",Geo Kahani
+https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TVP7g03.png" group-title="Entertainment",ARY Digital
+https://cdn05khi.tamashaweb.com:8087/jazzauth/ARYdigital-abr/live/vsat-ary-L/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W3rGM3B3/Sindhi-TV-KTN.jpg" group-title="Entertainment",KTN
+https://cdn5.mjunoon.tv:8087/web/KTN-149/live/149M/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Y92nk4XZ/2018-Animal-Planet-logo-svg.png" group-title="Documentary",ANIMAL PLANET
+https://cdn5.mjunoon.tv:8087/web/Animal-Planet-158-3/live/158-3L/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/512px-2019_Discovery_logo.svg.png" group-title="Documentary",Discovery
+https://cdn12isb.tamashaweb.com:8087/jazzauth/DiscoveryHD-abr/live/178M/chunks.m3u8
